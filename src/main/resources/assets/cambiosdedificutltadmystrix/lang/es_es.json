@@ -1,0 +1,9 @@
+{
+  "item.cambiosdedificutltadmystrix.corazon_dorado": "Corazón dorado",
+  "item.cambiosdedificutltadmystrix.vacuna_infeccion": "Vacuna contra la infección",
+  "item.cambiosdedificutltadmystrix.pildora_zombie": "Vacuna contra la infección",
+  "effect.cambiosdedificutltadmystrix.zombificacion": "Infección",
+  "death.attack.cambiosdedificutltadmystrix.toxic_water": "%1$s murió por el agua tóxica",
+  "death.attack.cambiosdedificutltadmystrix.infection": "%1$s sucumbió a la Infección",
+  "effect.cambiosdedificutltadmystrix.infeccion_evento": "Infección"
+}

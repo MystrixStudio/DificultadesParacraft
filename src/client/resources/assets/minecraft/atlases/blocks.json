@@ -1,0 +1,8 @@
+{
+  "sources": [
+    {"type": "single", "resource": "cambiosdedificutltadmystrix:block/purple_fire_0"},
+    {"type": "single", "resource": "cambiosdedificutltadmystrix:block/purple_fire_1"},
+    {"type": "single", "resource": "cambiosdedificutltadmystrix:block/purple_lava_still"},
+    {"type": "single", "resource": "cambiosdedificutltadmystrix:block/purple_lava_flow"}
+  ]
+}

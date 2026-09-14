@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "com.cambiosdedificutltadmystrix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BeeGrowCropGoalMixin",
+    "BlockStateRandomTickMixin",
+    "BoneMealItemMixin",
+    "EntityEternalFireMixin",
+    "EntityLavaPurifierMixin",
+    "FireBlockEternalMixin",
+    "FirstDecreeEffectMixin",
+    "LavaFluidMixin",
+    "LivingEntityAirMixin",
+    "LivingEntityDamageMixin",
+    "LivingEntityTotemMixin",
+    "PlayerHungerMixin",
+    "ToxicWaterMovementMixin",
+    "EntityNetherAccessMixin",
+    "ServerPlayerNetherAccessMixin",
+    "VillagerFertilityMixin",
+    "LivingEntityInfectionEventConsumeMixin",
+    "ThrownPotionWaterEternalFireMixin",
+    "WaterCauldronEternalFireMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
